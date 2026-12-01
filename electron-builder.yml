@@ -1,8 +1,8 @@
-appId: 'helioslauncher'
-productName: 'Helios Launcher'
-artifactName: '${productName}-setup-${version}.${ext}'
+appId: 'lpmlauncher'
+productName: 'LPM Launcher'
+artifactName: 'LPM-Launcher-setup-${version}.${ext}'
 
-copyright: 'Copyright © 2018-2026 Daniel Scalzi'
+copyright: 'Copyright © 2018-2026 Daniel Scalzi (Helios Launcher) | Customized for LPM'
 
 asar: true
 compression: 'maximum'
@@ -25,6 +25,7 @@ nsis:
   perMachine: false
   allowElevation: true
   allowToChangeInstallationDirectory: true
+  shortcutName: 'LPM Launcher'
 
 # macOS Configuration
 mac:
@@ -33,16 +34,16 @@ mac:
       arch:
         - 'x64'
         - 'arm64'
-  artifactName: '${productName}-setup-${version}-${arch}.${ext}'
+  artifactName: 'LPM-Launcher-setup-${version}-${arch}.${ext}'
   category: 'public.app-category.games'
 
 # Linux Configuration
 linux: 
   target: 'AppImage'
-  maintainer: 'Daniel Scalzi'
-  vendor: 'Daniel Scalzi'
-  synopsis: 'Modded Minecraft Launcher'
-  description: 'Custom launcher which allows users to join modded servers. All mods, configurations, and updates are handled automatically.'
+  maintainer: 'LPM'
+  vendor: 'LPM'
+  synopsis: 'LPM Minecraft Launcher'
+  description: 'Launcher for the LPM modded Minecraft server. Mods, configurations, and updates are handled automatically.'
   category: 'Game'
 
 
